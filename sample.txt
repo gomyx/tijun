@@ -1,0 +1,6 @@
+a1b2c3d Add retry to the upload client
+e4f5a6b fix: handle empty config
+0c9d8e7 Update docs.
+7f6e5d4 fixup! Add retry to the upload client
+3b2a1c0 refactor everything in the storage layer so that the cache and the index share one code path
+9a8b7c6 tweak spacing
